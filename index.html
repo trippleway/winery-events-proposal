@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Winery events proposal</title>
+<meta name="description" content="Two event concepts for Lulu Island Winery by Celina Liao: a weekday afternoon for companies and a seasonal vine wreath workshop, each with an interactive budget.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Winery events proposal by Celina Liao">
+<meta property="og:description" content="A weekday afternoon for companies and a seasonal vine wreath workshop, each with an interactive budget.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Cormorant+Garamond:wght@400;500;600&display=swap">
+<style>
+:root,:root[data-theme]{color-scheme:light;--cream:#f4f3ee;--sand:#e8e4d8;--copper:#bc855f;--brown:#7d593f;--olive:#575e3f;--deep:#2f3323;--brick:#8c2e1d;--ink:#313130;--mute:#62615f;--rule:#d2b49e}
+*{box-sizing:border-box;min-width:0}html{scrollbar-gutter:stable}
+body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.55 "Alegreya Sans","Gill Sans",sans-serif;overflow-x:clip}
+h1,h2,h3,.d{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:500;line-height:1.04;margin:0;text-wrap:balance;font-variant-numeric:lining-nums}
+h1{font-size:clamp(42px,6.1vw,84px);letter-spacing:-.015em}h2{font-size:clamp(34px,4.2vw,56px);letter-spacing:-.01em}h3{font-size:26px;line-height:1.15}
+p{margin:0;max-width:60ch}p+p{margin-top:14px}a{color:inherit}
+.w{padding-inline:max(5vw,20px)}.in{max-width:1240px;margin:auto}
+.sec{padding-block:clamp(56px,8vw,120px)}
+:focus-visible{outline:2px solid var(--copper);outline-offset:4px}
+/* menu */
+nav{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px solid var(--rule)}
+nav .in{display:flex;align-items:center;justify-content:space-between;height:72px}
+nav .me{font:600 23px "Cormorant Garamond",Georgia,serif;text-decoration:none;color:var(--brown)}
+#links{display:flex;gap:clamp(20px,3vw,44px);height:100%}
+#links a{display:flex;align-items:center;text-decoration:none;font-weight:500;border-bottom:3px solid transparent;border-top:3px solid transparent}
+#links a:hover{color:var(--brown)}#links a[aria-current]{border-bottom-color:var(--brick);color:var(--brick)}
+#mb{display:none;font:500 17px "Alegreya Sans",sans-serif;background:none;border:1px solid var(--copper);color:var(--ink);height:44px;padding:0 18px;cursor:pointer}
+@media(max-width:760px){nav .in{height:64px}#mb{display:block}#links{display:none;position:absolute;inset:64px 0 auto;height:auto;flex-direction:column;gap:0;background:var(--deep);color:var(--cream);padding:12px 20px 28px}#links.on{display:flex}#links a,#links a[aria-current],#links a:hover{font:500 34px/1.1 "Cormorant Garamond",Georgia,serif;padding:15px 0;border:0;border-bottom:1px solid #ffffff2e;color:inherit}#links a[aria-current]{color:var(--rule)}}
+/* heroes */
+.hero{color:var(--cream);background:var(--art);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,5vw,80px);min-height:min(760px,calc(100vh - 72px))}
+.hero .t{align-self:center;padding-block:56px}.hero .t p{margin-top:26px;font-size:clamp(18px,1.6vw,21px);max-width:46ch}
+.hero svg{align-self:end;width:100%;display:block;max-height:720px}.hero .by{color:#e9d5c6;font-size:16px!important;border-top:1px solid #ffffff40;padding-top:18px}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0;min-height:0}.hero .t{padding-block:52px 34px}.hero svg{width:82%;margin-left:18%}}
+/* overview */
+.lead{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,6vw,100px)}
+.duo{display:grid;grid-template-columns:1fr 1fr}
+.duo a{display:flex;flex-direction:column;color:var(--cream);text-decoration:none;padding:clamp(32px,5vw,72px) max(5vw,20px)}
+.duo a:first-child{background:var(--olive)}.duo a:last-child{background:var(--brick)}
+.duo p{margin:16px 0 40px;max-width:40ch}.duo dl{margin:auto 0 0}.duo dl div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;border-top:1px solid #ffffff45;padding:12px 0}
+.duo dd{margin:0;font:500 30px/1 "Cormorant Garamond",Georgia,serif;font-variant-numeric:lining-nums;white-space:nowrap}
+.go{margin-top:26px;font-weight:700;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}.duo a:hover .go{text-decoration-thickness:3px}
+@media(max-width:760px){.lead,.duo{grid-template-columns:minmax(0,1fr)}}
+/* details */
+.split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,6vw,100px)}
+.split>:first-child p{margin-top:20px}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.run{list-style:none;margin:0;padding:0}.run li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:18px;padding:17px 0;border-top:1px solid var(--rule);align-items:baseline}.run li:last-child{border-bottom:1px solid var(--rule)}
+.run b{font:500 28px/1 "Cormorant Garamond",Georgia,serif;color:var(--brown);font-variant-numeric:lining-nums}
+.sand{background:var(--sand)}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-top:clamp(32px,4vw,56px)}@media(max-width:860px){.tri{grid-template-columns:minmax(0,1fr)}}
+.tri>div{border-top:1px solid var(--copper);padding-top:20px}.tri p{margin-top:10px}
+.rounds>div{border-top-width:12px}
+.facts{margin:0;padding:0;list-style:none}.facts li{padding:13px 0;border-top:1px solid var(--rule)}.facts b{color:var(--brown)}
+/* model */
+.model{background:var(--deep);color:var(--cream)}.model .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:44px}@media(max-width:860px){.model .split{grid-template-columns:minmax(0,1fr)}}
+.pre{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.pre button,.model select{font:500 17px "Alegreya Sans",sans-serif;color:inherit;background:transparent;border:1px solid var(--copper);min-height:44px;padding:6px 18px;cursor:pointer;border-radius:0}.pre button:hover{background:var(--copper);color:#1d1f15}
+.model select{width:100%;margin:8px 0 22px;background:var(--deep)}
+.r{margin-bottom:12px}.r label{display:flex;justify-content:space-between;gap:12px;font-weight:500}.r output{font:500 26px/1 "Cormorant Garamond",Georgia,serif;font-variant-numeric:lining-nums;color:#ecc9ae}.r small{display:block;font-size:15px;color:#c3c1b2}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:transparent;cursor:pointer;--p:50%}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--copper) var(--p),#ffffff3d var(--p))}
+input[type=range]::-moz-range-track{height:2px;background:linear-gradient(90deg,var(--copper) var(--p),#ffffff3d var(--p))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-10px;border-radius:50%;background:var(--cream);border:6px solid var(--copper)}
+input[type=range]::-moz-range-thumb{width:10px;height:10px;border-radius:50%;background:var(--cream);border:6px solid var(--copper)}
+input[type=range]:focus-visible{outline-offset:-6px}
+.big{font:500 clamp(76px,10vw,136px)/.9 "Cormorant Garamond",Georgia,serif;font-variant-numeric:lining-nums;letter-spacing:-.03em;margin:8px 0 10px}
+.bh{display:flex;justify-content:space-between;margin-top:26px;font-weight:500}.bar{display:flex;gap:2px;height:16px;margin:8px 0;background:#ffffff14}.bar i{height:100%}
+.key{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:15px;color:#d9d7c9}.key i{display:inline-block;width:9px;height:9px;margin-right:7px}
+.out{margin:28px 0 0}.out div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;border-top:1px solid #ffffff33;padding:12px 0}.out dd{margin:0;font:500 27px/1 "Cormorant Garamond",Georgia,serif;font-variant-numeric:lining-nums;text-align:right}
+.note{font-size:15.5px;color:#c3c1b2;margin-top:34px;max-width:88ch}
+.seats{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin-top:26px}.seats i{aspect-ratio:1;border-radius:50%;border:1px solid #ffffff59}.seats .c{background:#8d8a78;border-color:#8d8a78}.seats .f{background:#b9573f;border-color:#b9573f}.seats .y{background:#d99a6c;border-color:#d99a6c}
+.seas li{grid-template-columns:minmax(0,190px) minmax(0,1fr)}.seas em{color:var(--brick);font-style:normal;font-weight:500;white-space:nowrap}@media(max-width:560px){.seas li{grid-template-columns:minmax(0,1fr);gap:4px}}
+/* funnel, tickets */
+.fun div{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;gap:16px;border-top:1px solid var(--rule);padding:12px 0}.fun b{font:500 46px/1 "Cormorant Garamond",Georgia,serif;font-variant-numeric:lining-nums;color:var(--brick)}.fun i{display:block;height:5px;background:var(--copper);margin-top:5px}
+.soft{color:var(--mute);font-size:16px}
+.next{display:block;background:var(--copper);color:#21160e;text-decoration:none}.next .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;padding-block:40px}.next:hover .d{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}.next .d{font-size:clamp(32px,4vw,52px)}
+footer{padding-block:28px;font-size:15.5px;color:var(--mute)}
+</style></head><body>
+<nav class="w"><div class="in"><a class="me" href="#overview">Celina Liao</a><button id="mb" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+<div id="links"><a href="#overview">Overview</a><a href="#corporate">Corporate</a><a href="#creative">Creative</a><a href="#plan">90-day plan</a></div></div></nav>
+<main>
+<div class="pg" data-p="overview">
+<header class="hero w" style="--art:#2f3323"><div class="in"><div class="t"><h1>Two events that bring new guests to the vineyard</h1><p>A weekday afternoon for companies, and a seasonal workshop made from the winery's own vines. Both are planned so one coordinator can run them with the team you already have.</p><p class="by">A proposal for Allison and John, Lulu Island Winery<br>Celina Liao, December 2026. Preliminary draft based on public information.</p></div><svg id="a1" viewBox="0 0 600 700" role="img" aria-label="Line engraving of vineyard rows beneath a low sun"></svg></div></header>
+<section class="w sec"><div class="in lead"><h2>One earns first. The other gets the winery seen.</h2><div><p>A company pays for the room, which covers about half of the fixed cost before anyone arrives. That makes it the safer event to start with.</p><p>The workshop is planned mainly for visibility. It produces content, brings in new visitors and sends each guest home with something from your vineyard. We cancel it before buying flowers if it will not cover its costs.</p></div></div></section>
+<section class="duo"><a href="#corporate"><h2>The Vineyard Afternoon</h2><p>A private tour, tasting and team session for companies, Tuesday to Thursday.</p><dl><div><dt>First event, 30 guests</dt><dd>$323</dd></div><div><dt>Once repeated</dt><dd>$479</dd></div><div><dt>Guests to break even, first event</dt><dd>16 of 40</dd></div></dl><span class="go">See the corporate plan</span></a>
+<a href="#creative"><h2>Vine &amp; Bloom</h2><p>A wreath workshop with a wine tasting, redesigned for each season.</p><dl><div><dt>First event, 22 guests</dt><dd>$341</dd></div><div><dt>Once repeated</dt><dd>$549</dd></div><div><dt>Guests to break even, first event</dt><dd>17 of 22</dd></div></dl><span class="go">See the creative plan</span></a></section>
+<section class="w sec" style="padding-block:44px"><div class="in"><p class="soft" style="max-width:90ch">These figures are contribution: revenue minus direct costs, including my own preparation time, before overhead and tax. They are not net profit. They rest on my cost assumptions, which each page lists and lets you change.</p></div></section>
+</div>
+
+<div class="pg" data-p="corporate">
+<header class="hero w" style="--art:#575e3f"><div class="in"><div class="t"><h1>The Vineyard Afternoon</h1><p>A half-day away from the office for teams of 20 to 40: a guided tour, three wines, a team challenge and a private room for the company's own session.</p></div><svg id="a2" viewBox="0 0 600 700" role="img" aria-label="Line drawing of a grapevine tunnel receding into the distance"></svg></div></header>
+<section class="w sec"><div class="in split"><div><h2>One afternoon, 30 guests</h2><p>Tuesday to Thursday in the Private VIP Room. Ending at 5 PM keeps it inside winter hours, so the client avoids the $150 hourly after-hours fee.</p><p>Friday stays clear for Vibes &amp; Vino.</p></div>
+<ol class="run"><li><b>1:00</b><span>Client setup and check-in inspection</span></li><li><b>1:30</b><span>Arrival, welcome and the winery's story</span></li><li><b>1:50</b><span>Half the group takes the 30-minute tour and three-wine tasting with a guide. I host an aroma-guessing challenge for the other half. Then they swap.</span></li><li><b>3:00</b><span>The company's own session: recognition, planning or a client talk</span></li><li><b>3:45</b><span>Open networking, with a bottle table for purchases and gift orders</span></li><li><b>4:30</b><span>Short feedback form and teardown</span></li><li><b>5:00</b><span>Check-out inspection</span></li></ol></div></section>
+<section class="w sec sand"><div class="in"><div class="lead"><h2>Three people on the day</h2><p>I handle everything before and after. On the day, two groups run at once, so I would need two colleagues from the tasting room.</p></div><div class="tri"><div><h3>Me</h3><p>Sales, quote, client contact and planning. On the day, I host the welcome and the team challenge.</p></div><div><h3>Tasting guide</h3><p>Leads the tour and the three-wine tasting, once for each group.</p></div><div><h3>Floor support</h3><p>Glassware, water, alcohol-free drinks and the bottle table.</p></div></div></div></section>
+<section class="w sec model"><div class="in"><h2>What one afternoon could contribute</h2><div id="m1"></div></div></section>
+<section class="w sec"><div class="in split"><div><h2>Finding the first client</h2><p>Begin with people who have already asked, then widen the search.</p><p class="soft">The numbers below are my 90-day planning targets, not past results.</p><div class="fun" id="fun" style="margin-top:28px"></div></div>
+<ul class="facts"><li><b>Past inquiries</b><br>Follow up on requests that never booked, and record why.</li><li><b>Richmond Chamber of Commerce</b><br>Almost 700 member businesses. Ask about hosting a member event.</li><li><b>Tourism Richmond</b><br>Its Business Events team has already profiled the winery. Ask about planner referrals.</li><li><b>Direct outreach</b><br>HR, office managers and executive assistants at Richmond companies.</li></ul></div></section>
+<section class="w sec sand"><div class="in"><h2>Built around your existing rules</h2><div class="tri"><div><h3>Booking</h3><p>Tour and tasting reserved 7 days ahead. A 50% deposit confirms the date, with the balance due 14 days before.</p></div><div><h3>Food</h3><p>The outside-food surcharge, up to $600, appears in the first quote so it never surprises a client later.</p></div><div><h3>Guests</h3><p>An alcohol-free option for everyone, shuttle transport recommended, and an indoor tasting if it rains.</p></div></div></div></section>
+<a class="next w" href="#creative"><div class="in"><span>Next: the creative plan</span><span class="d">Vine &amp; Bloom</span></div></a>
+</div>
+
+<div class="pg" data-p="creative">
+<header class="hero w" style="--art:#8c2e1d"><div class="in"><div class="t"><h1>Vine &amp; Bloom</h1><p>Guests twist a wreath from the winery's own pruned vines, dress it for the season and taste three wines while they work. They go home with a piece of the vineyard on their front door.</p></div><svg id="a3" viewBox="5 85 560 570" role="img" aria-label="Line drawing of a twisted grapevine wreath with leaves and three blooms"></svg></div></header>
+<section class="w sec"><div class="in"><div class="lead"><h2>Only a vineyard can offer this</h2><div><p>Your calendar already has live music on Fridays, PaintNite every other Friday and bingo. I found no regular craft made from the vineyard itself.</p><p>The base grows on site, which gives every guest a story to tell. Your Lunar New Year market, with a calligrapher and wine pairings, is listed as sold out, so seasonal culture has worked here before.</p></div></div>
+<div class="tri"><div><h3>It earns</h3><p>A $119 ticket, bottle sales on the day, and a private version for companies and groups, which I would offer first because the headcount is guaranteed.</p></div><div><h3>It is seen</h3><p>Each wreath carries a small winery tag with a link to the shop. A photo spot at the door gives guests a reason to post before they leave.</p></div><div><h3>It repeats</h3><p>The instructor brings the flowers and tools. One checklist and one base stay the same, so each season takes me less preparation.</p></div></div></div></section>
+<section class="w sec sand"><div class="in split"><div><h2>Five seasons to choose from</h2><p>I would run one pilot in spring 2027, then choose the seasons worth keeping.</p><p class="soft">Starting in spring leaves time to compare instructors, check the vines and promote the first date properly.</p></div><ol class="run seas"><li><b>Mother's Day</b><span><strong>May 9, 2027</strong><br>Fresh spring flowers, sold in pairs. <em>Rosé</em></span></li><li><b>Summer</b><span><strong>July and August</strong><br>Botanical sketching or sun prints in the Grapevine Tunnel. <em>Viognier</em></span></li><li><b>Harvest</b><span><strong>September and October</strong><br>Dried flowers, seed heads and grape leaves. <em>Merlot</em></span></li><li><b>Christmas</b><span><strong>Late November</strong><br>Evergreens and ribbon, with a gift bottle option. <em>Icewine</em></span></li><li><b>Valentine's Day</b><span><strong>February 2028</strong><br>A heart-shaped wreath with roses. Candle pouring is an alternative if you approve it. <em>Raspberry wine</em></span></li></ol></div></section>
+<section class="w sec"><div class="in split"><div><h2>One Sunday, 22 guests</h2><p>In the Private VIP Room, inside regular hours. Eight large tables seat three each, which sets the limit at 24.</p><p>Three people run it. The instructor brings all materials, teaches and cleans up. I host and film, and one tasting-room colleague pours.</p></div>
+<ol class="run"><li><b>12:30</b><span>Tables and vine bases ready; the instructor sets out flowers and tools</span></li><li><b>1:30</b><span>Check-in with ID, for guests 19 and over. First wine.</span></li><li><b>1:45</b><span>Short story of the vineyard, then twisting the base</span></li><li><b>2:30</b><span>Second wine. Guests add flowers and greenery.</span></li><li><b>3:30</b><span>Third wine, tags, photos and the bottle table</span></li><li><b>4:00</b><span>Close, feedback form and opt-in for the next season</span></li></ol></div></section>
+<section class="w sec model"><div class="in"><h2>What one workshop could contribute</h2><div id="m2"></div></div></section>
+<section class="w sec"><div class="in"><div class="lead"><h2>How 24 seats reach far more people</h2><p>The guests in the room are a small audience. The content they and we make is the larger one, so filming is part of the plan and not an afterthought.</p></div><div class="tri"><div><h3>Before</h3><p>A joint Instagram post with the instructor, so both audiences see it. Listings on Eventbrite and Tourism Richmond's event calendar. A QR code at Friday's Vibes &amp; Vino.</p></div><div><h3>On the day</h3><p>Two seats for local creators. I film the vines, the making and the finished wreaths for three or four Reels. The photo spot shows the winery's name.</p></div><div><h3>After</h3><p>The wreath tag carries a QR code with a return-visit offer, so we can count who comes back. The video goes into every corporate pitch.</p></div></div>
+<div class="split" style="margin-top:clamp(40px,5vw,72px)"><div><h3>What the first workshop should show</h3><p class="soft" style="margin-top:10px">Targets I would set for the test, not a forecast. If we miss them, we review before running a second.</p></div><div class="fun" id="brand"></div></div></div></section>
+<section class="w sec sand"><div class="in split"><div><h2>Where 22 guests come from</h2><p>People book workshops with a friend, so tickets are promoted in pairs. These are targets to test, and each channel gets its own link.</p></div><div class="fun" id="tix"></div></div></section>
+<section class="w sec"><div class="in"><h2>We decide before we spend</h2><div class="tri"><div><h3>Before tickets open</h3><p>Three all-inclusive instructor quotes with cancellation terms, a check that the pruned vines are clean and plentiful, and your approval of the budget.</p></div><div><h3>7 days before</h3><p>17 paid guests covers every cost, so the workshop goes ahead. With fewer, we move the date or refund, before any flowers are bought.</p></div><div><h3>The week after</h3><p>I report contribution, new visitors, tagged posts, opt-ins, bottles sold and company inquiries. Repeat only if it earns its place.</p></div></div></div></section>
+<section class="w sec sand"><div class="in lead"><h2>An idea for later</h2><div><p><b>Wine &amp; Connect</b>, a networking night for young professionals. It needs about 40 hours of my time to launch and depends on selling individual seats, so it does not belong in the first 90 days.</p><p>I would revisit it with a partner community that already has members and can sell the tickets.</p></div></div></section>
+<a class="next w" href="#plan"><div class="in"><span>Next: putting both into action</span><span class="d">The first 90 days</span></div></a>
+</div>
+
+<div class="pg" data-p="plan">
+<section class="w sec"><div class="in"><h1 style="max-width:12ch">The first 90 days</h1><div class="tri"><div><h2 class="d" style="color:var(--brown)">Days 1–30</h2><h3 style="margin-top:12px">Find the real numbers</h3><p>Review 3 to 6 months of inquiries, lost bookings and room use. Replace every cost assumption in this proposal. Agree on one corporate package and price.</p></div><div><h2 class="d" style="color:var(--brown)">Days 31–60</h2><h3 style="margin-top:12px">Sell the afternoon</h3><p>Contact past inquiries and 30 qualified companies. Track each lead by date, group size, quote, next step and reason lost. Collect three all-inclusive workshop quotes.</p></div><div><h2 class="d" style="color:var(--brown)">Days 61–90</h2><h3 style="margin-top:12px">Deliver and decide</h3><p>Run one company event and, if you approve it, one Vine &amp; Bloom pilot at least two weeks apart. Compare both with the model, then plan the next season.</p></div></div></div></section>
+<section class="w sec sand"><div class="in split"><div><h2>Realistic for one coordinator</h2><p>Together these take about 94 hours, or 18% of a full-time quarter. The rest stays free for current bookings, inquiries and your regular events.</p><p class="soft">My estimates, based on 13 weeks of 40 hours.</p></div><div class="fun" id="hrs"></div></div></section>
+<section class="w sec" style="background:var(--olive);color:var(--cream)"><div class="in split"><h2>Why I can run this</h2><ul class="facts" style="--rule:#ffffff40;--brown:#f0d3bd"><li><b>Light art festival, Taiwan</b><br>Founder and director. 10,000+ visitors over two weeks, a team of 40 and a budget of about CAD 30,000.</li><li><b>Logitech</b><br>Supported events with 300+ and 200+ guests, covering speakers, venue flow and VIP reception. Coordinated catering for about 40.</li><li><b>Creators and content</b><br>Coordinated 26 creators at Logitech and made Reels as a Kiehl's campus ambassador.</li><li><b>UBC</b><br>Master of Management, 2026.</li></ul></div></section>
+<section class="w sec"><div class="in split"><div><h2>What I would confirm with you</h2></div><ul class="facts"><li>Current rental rates, since the public brochure lists none</li><li>Staffing and wine cost for one group tasting, by day and by evening</li><li>Which two colleagues could support an event day</li><li>Whether pruned vines can be set aside, and whether they are safe to handle</li><li>Whether candle making is acceptable, given the ban on open flames</li><li>Whether eight tables sit comfortably in the VIP Room</li><li>The largest group one guide can lead</li><li>How the catering surcharge scales with guest count</li><li>Whether the restaurant planned for 2027 changes either offer</li></ul></div></section>
+<section class="w sec sand"><div class="in split"><div><h2>Public sources</h2><p class="soft">Checked December 22, 2026</p></div><ul class="facts"><li><a href="https://www.luluislandwinery.com/event-rental">Event Rental Brochure</a>: capacities, tables, $15 tour and tasting, hours, fees and candle rule</li><li><a href="https://www.luluislandwinery.com/shop">Winery shop</a>: wine range, and Merlot at $29.95</li><li><a href="https://www.exploretock.com/luluislandwinery/">Tock</a>: Friday Vibes &amp; Vino, $25 seated tasting, past Lunar New Year market</li><li><a href="https://www.paintnite.com/venues/lulu-island-winery">PaintNite</a>: every other Friday, from $45</li><li><a href="https://thebloomerie.ca/workshops/">The Bloomerie</a>: Vancouver floral workshops, $100 to $250 per person</li><li><a href="https://www.richmondchamber.ca/about-us/">Richmond Chamber of Commerce</a>: member count</li><li><a href="https://www.visitrichmondbc.com/business-development-venue-spotlight-lulu-island-winery/">Tourism Richmond</a>: venue profile, alcohol-free options, restaurant plan</li></ul></div></section>
+</div></main>
+<footer class="w"><div class="in">Independent proposal by Celina Liao, not an official winery publication. All amounts in Canadian dollars. <a href="Winery_Events_Proposal_Celina_Liao.pdf">Download the two-page PDF</a></div></footer>
+<script>{
+const f1=n=>n.toFixed(1);
+// Vineyard rows running to the horizon, drawn as line engraving
+const vineyard=(ink,sun)=>{let s=`<clipPath id="va"><path d="M10 700V300a290 290 0 0 1 580 0V700z"/></clipPath><g clip-path="url(#va)" fill="none" stroke="${ink}" stroke-linecap="round">`;
+for(let i=0;i<34;i++){const y=14+i*10.2,d=Math.abs(y-235),c=d<78?Math.sqrt(78*78-d*d):0;s+=c?`<path d="M0 ${y}H${f1(390-c-7)}M${f1(390+c+7)} ${y}H600" stroke-width="${f1(.35+i*.022)}"/>`:`<path d="M0 ${y}H600" stroke-width="${f1(.35+i*.022)}"/>`}
+s+=`<circle cx="390" cy="235" r="78" fill="${sun}" stroke="none"/>`;
+const hill=(b,a,p)=>{let d=`M0 700V${b}`;for(let x=0;x<=600;x+=12)d+=`L${x} ${f1(b-a*Math.sin(x/600*Math.PI+p)-a*.3*Math.sin(x/90+p))}`;return d+'V700z'};
+s+=`<path d="${hill(352,42,.5)}" fill="var(--art)" stroke-width="1.2"/>`;for(let i=1;i<9;i++)s+=`<path d="${hill(352+i*7,42-i*3.4,.5)}" fill="var(--art)" stroke-width=".6"/>`;
+s+=`<path d="M0 396H600V700H0z" fill="var(--art)" stroke="none"/><path d="M0 396H600"/>`;
+for(let r=-22;r<=22;r++){const x0=300+r*9,x1=300+r*92;s+=`<path d="M${x0} 396L${x1} 700" stroke-width=".7"/>`;
+for(let p=2;p<=20;p++){const u=(p/20)**2,x=x0+(x1-x0)*u,y=396+304*u,h=3+58*u;if(x<-60||x>660)continue;
+const b=h*.5;s+=`<path d="M${f1(x)} ${f1(y)}v${f1(-h)}" stroke-width="${f1(.45+u*.9)}"/>`;for(let q=0;q<6;q++){const l=b*(q%2?.78:1)*(q==0||q==5?.7:1),Y=y-h*(.42+q*.115);s+=`<path d="M${f1(x-l)} ${f1(Y)}q${f1(l*.5)} ${f1(-h*.07)} ${f1(l)} 0t${f1(l)} 0" stroke-width="${f1(.4+u*1.1)}"/>`}}}
+return s+`</g><path d="M10 700V300a290 290 0 0 1 580 0V700" fill="none" stroke="${ink}" stroke-width="1.5"/>`};
+// Grapevine tunnel as receding arches
+const arches=ink=>{let s=`<g fill="none" stroke="${ink}">`;const at=k=>1/(1+k*.2),X=300,V=400;
+for(let k=0;k<30;k++){const q=at(k),w=285*q,b=V+290*q,y=V-85*q;s+=`<path d="M${f1(X-w)} ${f1(b)}V${f1(y)}a${f1(w)} ${f1(w)} 0 0 1 ${f1(2*w)} 0V${f1(b)}" stroke-width="${f1(.5+q*2)}"/>`}
+const e=at(29);for(let j=0;j<=24;j++){const a=Math.PI*j/24,c=Math.cos(a)*285,d=85+Math.sin(a)*285;s+=`<path d="M${f1(X-c)} ${f1(V-d)}L${f1(X-c*e)} ${f1(V-d*e)}" stroke-width=".7"/>`}
+for(const d of[20,-50,-120,-190,-290])for(const g of[-1,1])s+=`<path d="M${X+g*285} ${V-d}L${f1(X+g*285*e)} ${f1(V-d*e)}" stroke-width=".7"/>`;
+for(let j=-5;j<=5;j++)s+=`<path d="M${X+j*57} 690L${f1(X+j*57*e)} ${f1(V+290*e)}" stroke-width=".5"/>`;return s+'</g>'};
+// Three glasses, one for each round
+const glasses=(ink,cols)=>{let s='';[[150,250,1],[318,178,1.18],[474,306,.86]].forEach(([x,y,k],i)=>{const bowl='M-78 0C-104 120-74 214 0 224S104 120 78 0';
+s+=`<g transform="translate(${x} ${y}) scale(${k})"><clipPath id="g${i}"><path d="${bowl}z"/></clipPath><g clip-path="url(#g${i})"><rect x="-120" y="${96-i*4}" width="240" height="160" fill="${cols[i]}"/>`;
+for(let j=0;j<20;j++)s+=`<path d="M-120 ${102-i*4+j*6.4}H120" stroke="${ink}" stroke-width="${f1(.25+j*.045)}"/>`;
+s+=`</g><g fill="none" stroke="${ink}" stroke-width="1.6"><path d="${bowl}"/><ellipse cx="0" cy="0" rx="78" ry="9"/><path d="M-4 224C-3 290-3 330-5 392M4 224C3 290 3 330 5 392"/><ellipse cx="0" cy="398" rx="66" ry="9"/></g></g>`});return s};
+// Twisted grapevine wreath with blooms gathered at one side
+const wreath=(ink,bg,fill)=>{let z=11;const R=()=>(z=z*16807%2147483647)/2147483647,X=300,Y=330;let s=`<g fill="none" stroke="${ink}" stroke-linecap="round" stroke-linejoin="round">`;
+for(let k=0;k<13;k++){const r=196+(k-6)*3.1,a=9+R()*11,n=3+k%4,p=R()*6.3;let d='';for(let i=0;i<=180;i++){const t=i/180*2*Math.PI,q=r+a*Math.sin(n*t+p)+4*Math.sin(11*t+p);d+=(i?'L':'M')+f1(X+q*Math.cos(t))+' '+f1(Y+q*Math.sin(t))}s+=`<path d="${d}z" stroke-width="${f1(.8+R()*1.3)}"/>`}
+for(let i=0;i<9;i++){const t=-2.5+i*.42,x=X+216*Math.cos(t),y=Y+216*Math.sin(t),g=i%2?1:-1;s+=`<path transform="translate(${f1(x)} ${f1(y)}) rotate(${f1(t*57.3)}) scale(1 ${g})" d="M0 0c14 0 24 6 24 15s-13 9-13 1 15-11 24-3" stroke-width="1.1"/>`}
+const leaf=(x,y,a,l)=>{s+=`<g transform="translate(${f1(x)} ${f1(y)}) rotate(${f1(a)})"><path d="M0 0C${f1(l*.25)} ${f1(-l*.34)} ${f1(l*.75)} ${f1(-l*.3)} ${l} 0C${f1(l*.75)} ${f1(l*.3)} ${f1(l*.25)} ${f1(l*.34)} 0 0z" fill="${bg}" stroke-width="1.3"/><path d="M0 0H${l}" stroke-width=".9"/>`;for(let j=1;j<7;j++){const u=l*j/7.5,h=l*.2*Math.sin(Math.PI*j/7.5);s+=`<path d="M${f1(u)} 0l${f1(h*.8)} ${f1(-h)}M${f1(u)} 0l${f1(h*.8)} ${f1(h)}" stroke-width=".7"/>`}s+='</g>'};
+for(let i=0;i<21;i++){const t=1.25+i*.115,g=i%2?1:-1;leaf(X+(200+g*14)*Math.cos(t),Y+(200+g*14)*Math.sin(t),t*57.3+(g>0?-38:218)+R()*24,58+R()*30)}
+const bloom=(x,y,r,c)=>{for(let k=0;k<3;k++){const q=r*(1-k*.3),n=9-k*2;for(let i=0;i<n;i++)s+=`<path transform="translate(${x} ${y}) rotate(${f1(i*360/n+k*17)})" d="M0 0C${f1(q*.42)} ${f1(-q*.4)} ${f1(q*.4)} ${f1(-q)} 0 ${f1(-q)}S${f1(-q*.42)} ${f1(-q*.4)} 0 0z" fill="${k?c:bg}" stroke-width="1.2"/>`}s+=`<circle cx="${x}" cy="${y}" r="${f1(r*.13)}" fill="${ink}"/>`};
+bloom(110,400,40,fill);bloom(236,528,42,fill);bloom(158,476,62,fill);
+return s+'</g>'};
+
+const $=i=>document.getElementById(i),m=n=>(n<0?'−$':'$')+Math.abs(Math.round(n)).toLocaleString('en-CA'),id=v=>v;
+$('a1').innerHTML=vineyard('#cf9b76','#bc855f');$('a2').innerHTML=arches('#ecdcca');$('a3').innerHTML=wreath('#f4e6d8','#8c2e1d','#a8432f');
+const B=29.95,W=26;
+const model=(root,k,c)=>{
+ $(root).innerHTML=`<p style="margin-top:18px">${c.intro}</p><div class="pre">${c.pre.map((p,i)=>`<button type="button" data-i="${i}">${p[0]}</button>`).join('')}</div><div class="split"><div>${c.rooms?`<label for="${k}room">Room</label><select id="${k}room"><option value="40">Private VIP Room, up to 40</option><option value="120">Main Lounge, up to 120</option></select>`:''}${c.S.map(([i,l,a,z,s,d,h])=>`<div class="r"><label for="${k}${i}">${l}<output id="${k}${i}out"></output></label><small>${h}</small><input type="range" id="${k}${i}" min="${a}" max="${z}" step="${s}" value="${d}"></div>`).join('')}</div>
+ <div><div>Contribution per event</div><div class="big" id="${k}con"></div><div id="${k}mar"></div>${c.seats?`<div class="seats" id="${k}seats" aria-hidden="true"></div><div class="key" style="margin-top:10px"><span><i style="background:#8d8a78"></i>Covers costs</span><span><i style="background:#d99a6c"></i>Adds contribution</span><span><i style="background:#b9573f"></i>Creator seat</span><span><i style="border:1px solid #ffffff80"></i>Unsold</span></div>`:''}
+ <div class="bh"><span>Revenue</span><span id="${k}rev"></span></div><div class="bar" id="${k}rb"></div><div class="key" id="${k}rk"></div><div class="bh"><span>Cost</span><span id="${k}cost"></span></div><div class="bar" id="${k}cb"></div><div class="key" id="${k}ck"></div>
+ <dl class="out"><div><dt>Guests to break even</dt><dd id="${k}be"></dd></div></dl></div></div><p class="note">${c.note}</p>`;
+ const C=['#cf9b76','#a3ab82','#e8dcc4','#b9573f','#8d8a78','#d9b45f','#7f9aa0'],sum=a=>a.reduce((x,y)=>x+y[1],0);
+ const bar=(b,key,a,t)=>{$(k+b).innerHTML=a.map((x,i)=>`<i style="width:${100*x[1]/t}%;background:${C[i]}"></i>`).join('');$(k+key).innerHTML=a.map((x,i)=>`<span><i style="background:${C[i]}"></i>${x[0]} ${m(x[1])}</span>`).join('')};
+ const calc=()=>{const cap=c.rooms?+$(k+'room').value:c.cap-$(k+'s').value;$(k+'g').max=cap;const x={};
+  for(const s of c.S){const e=$(k+s[0]);x[s[0]]=+e.value;$(k+s[0]+'out').textContent=s[7](+e.value);e.style.setProperty('--p',100*(e.value-e.min)/(e.max-e.min)+'%')}
+  const R=c.rev(x),K=c.cost(x),rev=sum(R),cost=sum(K),y=rev-cost,t=Math.max(rev,cost,1);
+  $(k+'con').textContent=m(y);$(k+'mar').textContent=rev?(100*y/rev).toFixed(1).replace('-','−')+'% of revenue':'';$(k+'rev').textContent=m(rev);$(k+'cost').textContent=m(cost);bar('rb','rk',R,t);bar('cb','ck',K,t);
+  let n=1;for(;n<=cap;n++){const q={...x,g:n};if(sum(c.rev(q))-sum(c.cost(q))>=-1e-9)break}
+  $(k+'be').textContent=n>cap?'Not within capacity':n+' of '+cap;
+  if(c.seats)$(k+'seats').innerHTML=Array.from({length:c.cap},(_,i)=>`<i class="${i>=cap?'f':i<x.g?(i<n?'c':'y'):''}"></i>`).join('')};
+ $(root).addEventListener('input',calc);
+ $(root).querySelector('.pre').onclick=e=>{const p=c.pre[e.target.dataset.i];if(p)Object.entries(p[1]).forEach(([i,v])=>{const el=$(k+i);el.value=v;el.dispatchEvent(new Event('input',{bubbles:true}))})};
+ calc()};
+const HR=['h','My preparation hours',0,40,1],hv=v=>v+' h',bot=x=>x.g*x.b/10*B;
+model('m1','c',{rooms:1,intro:'Move any slider to test it. Please replace my assumptions with your actual figures.',
+ pre:[['First event',{room:40,g:30,r:375,e:25,b:4,v:9,f:400,h:12}],['Repeat event',{room:40,g:30,r:375,e:25,b:4,v:9,f:400,h:6}],['Small team of 20',{room:40,g:20,r:375,e:25,b:4,v:9,f:400,h:6}],['Group of 80',{room:120,g:80,r:600,e:25,b:4,v:9,f:900,h:12}]],
+ S:[['g','Guests',5,40,1,30,'Capacity from the public brochure',id],['r','Room rental',0,1500,25,375,'Assumption: no public rate',m],['e','Package price per guest',10,60,1,25,'Assumption. Published: tour and tasting add-on $15, seated tasting $25',m],['b','Bottles sold per 10 guests',0,10,1,4,'Assumption',id],['v','Direct cost per guest',0,30,1,9,'Assumption: wine poured, glassware, supplies',m],['f','Event-day staffing',0,2000,25,400,'Assumption: three people for about five hours',m],[...HR,12,'Estimate, valued at $26 an hour',hv]],
+ rev:x=>[['Room',x.r],['Package',x.g*x.e],['Bottles',bot(x)]],cost:x=>[['Staffing',x.f],['Guest cost',x.g*x.v],['Bottle cost',bot(x)/2],['Preparation',x.h*W]],
+ note:'Contribution is not net profit. It leaves out overhead and tasting-room sales displaced by the event. The 15% service fee, taxes and catering surcharge are also excluded. Bottles use the $29.95 Merlot price and an assumed cost of 50% of retail. $26 is the top of the posted pay range, used to be cautious.'});
+model('m2','k',{seats:1,cap:24,intro:'Each dot is a seat. Move any slider to see how many must sell before the workshop covers its costs.',
+ pre:[['First workshop',{s:2,g:22,e:119,b:4,i:45,v:12,f:250,r:375,h:16}],['Repeat workshop',{s:2,g:22,e:119,b:4,i:45,v:12,f:250,r:375,h:8}],['Minimum to run',{s:2,g:17,e:119,b:4,i:45,v:12,f:250,r:375,h:16}],['Private group of 20',{s:0,g:20,e:119,b:4,i:45,v:12,f:250,r:0,h:16}]],
+ S:[['s','Free seats for local creators',0,4,1,2,'Each one costs us the instructor rate plus wine',id],['g','Paying guests',5,24,1,22,'24 seats in all: eight large tables, three guests each',id],['e','Ticket price',45,180,1,119,'Assumption. Vancouver floral workshops run $100 to $250',m],['i','Instructor, all-inclusive per guest',0,120,1,45,'Target, to confirm with three quotes: teaching, flowers, tools and cleanup',m],['v','Wine and snack per guest',0,40,1,12,'Assumption',m],['b','Bottles sold per 10 guests',0,10,1,4,'Assumption',id],['f','Event-day staffing',0,1000,25,250,'Assumption: two people for about five hours',m],['r','Room rental given up',0,1000,25,375,'Assumption. Zero if the room would not have been rented',m],[...HR,16,'Estimate, valued at $26 an hour',hv]],
+ rev:x=>[['Tickets',x.g*x.e],['Bottles',bot(x)]],cost:x=>[['Instructor and materials',x.g*x.i],['Wine and snack',x.g*x.v],['Staffing',x.f],['Room',x.r],['Preparation',x.h*W],['Bottle cost',bot(x)/2],['Creator seats',x.s*(x.i+x.v)]],
+ note:'Contribution is not net profit. It leaves out overhead, ticketing fees and taxes. Bottles use the $29.95 Merlot price and an assumed cost of 50% of retail. In the private group example, the client pays the room rental separately. The instructor rate is a negotiating target well below studio retail prices. Above about $55 a guest, even a nearly full room barely covers the first workshop, so I would not go ahead.'});
+const rows=(i,a,t)=>{$(i).innerHTML=a.map(([n,l])=>`<div><b>${n}</b><span>${l}<i style="width:${100*n/t}%"></i></span></div>`).join('')};
+rows('fun',[[30,'companies contacted'],[6,'real conversations'],[2,'proposals sent'],[1,'event booked']],30);
+rows('tix',[[8,"The winery's social channels and email list"],[6,"The instructor's own followers"],[5,'Eventbrite'],[3,'Friends invited by guests']],8);
+rows('brand',[[10,'posts that tag the winery'],[15,'guests who opt in for the next season'],[1,'company inquiry from the video or the day']],15);
+rows('hrs',[[30,'Contacting 30 companies'],[21,'Vine &amp; Bloom pilot, including the day'],[18,'First company event, including the day'],[15,'Reviewing past inquiries'],[10,'Building the package and templates']],30);
+const P=['overview','corporate','creative','plan'],links=$('links'),mb=$('mb');
+const shut=()=>{links.classList.remove('on');mb.setAttribute('aria-expanded','false');mb.textContent='Menu'};
+const show=first=>{const h=location.hash.slice(1),p=P.includes(h)?h:P[0];document.querySelectorAll('.pg').forEach(e=>e.hidden=e.dataset.p!==p);links.querySelectorAll('a').forEach(a=>a.hash==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));shut();if(first!==1)scrollTo(0,0)};
+mb.onclick=()=>{const o=links.classList.toggle('on');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
+links.addEventListener('click',e=>{if(e.target.hash===location.hash)shut()});
+addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
+addEventListener('hashchange',show);show(1);
+}</script>
+
+</body></html>
